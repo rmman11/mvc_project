@@ -5,8 +5,8 @@ $slug = $_GET['slug'] ?? '';
 $current_page = max(1, (int) ($_GET['brand_page'] ?? 1));
 $per_page = 3;
 
-$total_products = get_product_count();
-$total_pages = (int) ceil($total_products / $per_page);
+$total_brands = get_brand_count();
+$total_pages = (int) ceil($total_brands / $per_page);
 
 $current_page = min($current_page, max(1, $total_pages));
 
