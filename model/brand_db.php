@@ -1,6 +1,17 @@
 <?php
 
 
+function get_brand_count() {
+    global $db;
+
+    $query = "SELECT COUNT(*) FROM brands";
+    $statement = $db->query($query);
+
+    $count = $statement->fetchColumn();
+    $statement->closeCursor();
+
+    return (int) $count;
+}
 
 
 function get_brand_page($page, $per_page = 5) {
